@@ -33,7 +33,7 @@ conda activate gaia_archive_tutorial
 ```
 
 ## License
-This project is licensed under the terms included in the [LICENCE.txt](LICENCE.txt) file.
+This project is licensed under the terms included in the [LICENSE.txt](LICENSE.txt) file.
 
 ### Third-Party Dependencies
 To generate the list of third-party dependencies and their licenses, run:
