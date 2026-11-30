@@ -32,6 +32,15 @@ To activate the environment:
 conda activate gaia_archive_tutorial
 ```
 
+or type the following to install and activate the Gaia DR4 kernel:
+```bash
+CONDA_SUBDIR=osx-64 conda create -n Gaia-DR4 python=3.12
+conda activate Gaia-DR4
+pip install -r data-release-4-tutorials/requirements.txt
+```
+
+
+
 ## License
 This project is licensed under the terms included in the [LICENSE.txt](LICENSE.txt) file.
 
