@@ -1,0 +1,10 @@
+astropy
+astroquery
+epoch_image_visualiser
+gaiagravlensxpy
+gaiasupdate
+gaiaxpy
+ipython
+matplotlib
+numpy
+pandas
